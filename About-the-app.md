@@ -4,15 +4,15 @@
 Voordat er gestart kon worden met de opdracht, heb ik eerst een plan gemaakt voor de app. Daarin heb ik schetsten gemaakt hoe de app eruit moet komen te zien. 
 
 ![Schets voor de Friendsbook app](https://github.com/Centuriooo/Friendsbook/assets/71231148/0b07d4e5-5b7a-4e54-bf76-0a8ce025cbde)
-_Schets voor de Friendsbook app_
+_afbeelding 1: schets voor de friendsbook app v1.0_
 
-Zoals in de schets te zien is, krijgt de app een 3-tal pagina’s. De frontpage bevat alle toegevoegde vrienden. Rechtsboven op deze pagina komt een knopje “add”. Met dat knopje kan er een nieuwe vriend toegevoegd worden. Op deze pagina wordt het mogelijk om informatie in te vullen over de desbetreffende vriend, zoals naam, verjaardag, telefoon nummer en email. onder aan de pagina komen twee buttons, “save” voor opslaan en “Delete” om te verwijderen. Onderaan elke pagina komt een bar met twee knoppen, “Friends” die verwijst naar de frontpage en “About” die verwijst naar de derde pagina about page. Op de about page komt een knop met daarin naar een link naar de info pagina over de app. Ook is er op deze pagina nog ruimte voor eventueel wat informatie over de app. 
+Zoals in de schets (afbeelding 1) te zien is, krijgt de app een 3-tal pagina’s. De frontpage bevat alle toegevoegde vrienden. Rechtsboven op deze pagina komt een knopje “add”. Met dat knopje kan er een nieuwe vriend toegevoegd worden. Op deze pagina wordt het mogelijk om informatie in te vullen over de desbetreffende vriend, zoals naam, verjaardag, telefoon nummer en email. onder aan de pagina komen twee buttons, “save” voor opslaan en “Delete” om te verwijderen. Onderaan elke pagina komt een bar met twee knoppen, “Friends” die verwijst naar de frontpage en “About” die verwijst naar de derde pagina about page. Op de about page komt een knop met daarin naar een link naar de info pagina over de app. Ook is er op deze pagina nog ruimte voor eventueel wat informatie over de app. 
 
 Bij het maken van de app, heb ik veel gebruik gemaakt van de tutorials uit assignment 1. Ik heb weinig ervaring met het programmeren in xamarin en C# en had hierdoor dus veel aan de tutorials. Aan de hand van de tutorial code heb ik het een en ander aangepast en bijgevoegd om zo tot de friendsbook app te komen. 
 
 ![Front-page2](https://github.com/Centuriooo/Friendsbook/assets/71231148/9acc0bf4-a621-4d5f-a83c-de6e5784e260)
 
-_frontpage friendsbook app_
+_afbeelding 2: frontpage friendsbook app_
 
 De frontpage is gebaseerd op de forntpage van de notes app uit de tutorial. Hier wordt alleen de namen van de vrienden getoond. Wanneer je op de naam klikt, kom je op de pagina uit waar de informatie voor de vriend getoond wordt. 
 
